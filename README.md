@@ -1,5 +1,23 @@
 # Agentic Weather App
 
+Refer to [Setup.md](Setup.md) for Agentic workflow setup instructions.
+
+Official Exercise of GH-600
+
+## Lab 1
+
+Set up GitHub Agentic Workflows in a repository and author an agentic workflow using Markdown.
+
+[Agentic Workflows That Read the Room](https://github.com/skills/agentic-workflows-that-read-the-room)
+
+## Lab 2
+
+Coordinate an Orchestrator, Planner, Designer, and Coder agent to complete a small software project from planning through validation.
+
+[Agent Orchestration: Build Your AI Dream Team](https://github.com/skills/agent-orchestration-build-your-ai-dream-team#agent-orchestration-build-your-ai-dream-team)
+
+# About the Weather App
+
 A lightweight Flask weather dashboard that uses the [Open-Meteo](https://open-meteo.com/) APIs to resolve a city name and display its current weather.
 
 The page provides a city search, weather condition icon, temperature, humidity, wind speed, and a dynamic theme based on the reported conditions.
