@@ -1,5 +1,5 @@
 # Agentic Weather App
-
+A weather app build fro Harman Agentic Demos
 Refer to [Setup.md](Setup.md) for Agentic workflow setup instructions.
 
 Official Exercise of GH-600
